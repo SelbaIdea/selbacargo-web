@@ -449,3 +449,28 @@ strong{color:var(--text);font-weight:600}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.site-header,.cta,.site-footer{display:none}}
+
+/* ---------- Información legal y cookies ---------- */
+.foot-law{display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot-law a{color:#B6B9C1;text-decoration:none}
+.foot-law a:hover{color:var(--accent)}
+@media (max-width:900px){.foot-legal{flex-direction:column;gap:12px}}
+
+.legal{max-width:760px}
+.legal > *+*{margin-top:16px}
+.legal h2{font-size:1.25rem;margin-top:40px}
+.legal ul{padding-left:20px}
+.legal li{color:var(--text-2);margin-top:6px}
+.legal a{color:var(--accent-text)}
+.legal a:hover{color:var(--brand)}
+.legal-table{margin-top:20px}
+.legal-table .ptable td:first-child{width:auto}
+.cookie-state{border:1px solid var(--border);border-radius:var(--r-lg);background:var(--surface-2);padding:24px;margin-top:28px}
+.cookie-state p{margin-bottom:16px}
+
+.consent{display:grid;gap:12px;border-top:1px solid var(--border);padding-top:18px}
+.consent a{color:var(--accent-text)}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.9375rem;color:var(--text);cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--accent);cursor:pointer}
+.check .req{color:var(--danger)}
+.form-foot{justify-content:flex-end}

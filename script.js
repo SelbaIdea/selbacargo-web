@@ -53,11 +53,18 @@
     var bad = [];
     if (!val('nombre')) bad.push('nombre');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email'))) bad.push('email');
+    var priv = form.elements['privacidad'];
+    var privOk = !priv || priv.checked;
     form.querySelectorAll('.field input').forEach(function (i) { i.style.borderColor = ''; });
     if (bad.length) {
       bad.forEach(function (n) { form.elements[n].style.borderColor = 'var(--danger)'; });
       form.elements[bad[0]].focus();
       show(err, 'Revisa los campos marcados: necesitamos tu nombre y un correo válido.');
+      return;
+    }
+    if (!privOk) {
+      priv.focus();
+      show(err, 'Para enviar el mensaje tienes que aceptar la Política de privacidad.');
       return;
     }
 
@@ -74,6 +81,7 @@
         'Correo: ' + val('email'),
         'Teléfono: ' + (val('telefono') || '-'),
         'Personas en el equipo: ' + (val('equipo') || '-'),
+        'Política de privacidad: aceptada',
         '',
         val('mensaje')
       ].join('\n');
