@@ -4,6 +4,15 @@
    grafito #1E1F24 · naranja operativo #FF7A00 · Inter + Oswald
    ================================================================= */
 
+/* Tipografías alojadas en la propia web (Inter y Oswald, licencia SIL OFL 1.1).
+   Sin Google Fonts: carga más rápida y ningún dato del visitante sale a terceros. */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/oswald-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/oswald-latin-600-normal.woff2) format('woff2')}
+
 :root{
   /* Color · mismos roles que la app */
   --brand:#1E1F24;
@@ -474,3 +483,7 @@ strong{color:var(--text);font-weight:600}
 .check input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--accent);cursor:pointer}
 .check .req{color:var(--danger)}
 .form-foot{justify-content:flex-end}
+
+/* Inicio: frase clave como H1 y lema con el aspecto del titular */
+h1.hero-kicker{font-family:var(--f);font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3);line-height:1.5;display:block;margin-bottom:24px}
+.hero-title{font-family:var(--fd);font-weight:600;text-transform:uppercase;letter-spacing:.005em;line-height:1.02;font-size:clamp(2.5rem,5.6vw,4.4rem);color:var(--text)}
