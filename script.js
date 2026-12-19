@@ -122,4 +122,10 @@
       })
       .then(function () { submit.disabled = false; submit.textContent = 'Enviar mensaje'; });
   });
+  // Vídeo de producto: con «reducir movimiento» no arranca solo; se muestran los controles
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.hero-video video').forEach(function (v) {
+      v.removeAttribute('autoplay'); v.pause(); v.controls = true;
+    });
+  }
 })();
