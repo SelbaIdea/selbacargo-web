@@ -121,6 +121,16 @@
     <nav class="nav" id="nav" aria-label="Principal">
       <a href="/" aria-current="page">Inicio</a>
       <a href="/producto">Producto</a>
+      <div class="nav-drop">
+        <button class="nav-drop__btn" type="button" aria-expanded="false" aria-controls="navSol">Soluciones<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-drop__menu" id="navSol">
+          <a href="/hojas-de-carga-para-eventos"><b>Hojas de carga</b><span>Preparado y cargado sin papel</span></a>
+          <a href="/inventario-material-tecnico-eventos"><b>Inventario</b><span>Material técnico al día</span></a>
+          <a href="/evitar-solapes-de-material"><b>Evitar solapes</b><span>Un equipo, un evento</span></a>
+          <a href="/software-empresas-de-sonido"><b>Empresas de sonido</b><span>PA, microfonía y bolos</span></a>
+          <a href="/software-empresas-de-iluminacion"><b>Empresas de iluminación</b><span>Robótica, truss y averías</span></a>
+        </div>
+      </div>
       <a href="/precios">Precios</a>
       <a href="/contacto">Contacto</a>
       <div class="nav-mobile-cta"><a class="btn btn--primary" href="/contacto">Solicitar demo</a></div>
@@ -202,93 +212,40 @@
   </div>
 </section>
 
-<section class="section">
-  <div class="container split">
-    <div class="rail"><div class="rail-inner"><span class="num">01</span><span class="name">El problema</span></div></div>
-    <div>
-      <h2 class="display sec-title">El material no se pierde en el escenario. Se pierde en el almacén.</h2>
-      <p class="lead sec-intro">Hojas de cálculo que nadie actualiza, el mismo equipo reservado para dos bolos y cargas a medianoche con una lista en papel. La operativa de una empresa de eventos se decide antes de salir por la puerta.</p>
-      <ul class="problems">
-        <li><span class="k">A</span><h3>Stock que no cuadra</h3><p>Material que se presta y no vuelve. Nadie sabe con certeza qué queda libre para el próximo evento.</p></li>
-        <li><span class="k">B</span><h3>Reservas que se pisan</h3><p>Dos eventos con el mismo line array. El conflicto aparece cuando ya no hay margen para resolverlo.</p></li>
-        <li><span class="k">C</span><h3>Cargas a ciegas</h3><p>Listas a mano, sin saber qué está preparado, qué va en la furgoneta y qué se quedó en la nave.</p></li>
-      </ul>
+<section class="home-hub">
+  <div class="container">
+    <div class="hub-head">
+      <h2 class="display">¿Qué quieres ver?</h2>
+      <a class="link" href="/contacto">O pide una demo con tu material</a>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card hub-card--main" href="/producto">
+        <span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/><path d="M8 21h8"/></svg></span>
+        <span><h3>Cómo funciona</h3><p>Inventario, eventos, cargas, rutas e incidencias</p></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="hub-card" href="/precios">
+        <span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
+        <span><h3>Precios</h3><p>Desde 39 €/mes · 14 días de prueba gratis</p></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="hub-card" href="/hojas-de-carga-para-eventos">
+        <span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
+        <span><h3>Hojas de carga</h3><p>Preparado y cargado, sin papel</p></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="hub-card" href="/inventario-material-tecnico-eventos">
+        <span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></span>
+        <span><h3>Inventario</h3><p>Qué tienes y qué está libre cada día</p></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="hub-card" href="/software-empresas-de-sonido">
+        <span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></span>
+        <span><h3>Empresas de sonido</h3><p>PA, microfonía, cableado y bolos</p></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="hub-card" href="/software-empresas-de-iluminacion">
+        <span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></span>
+        <span><h3>Empresas de iluminación</h3><p>Robótica, truss y averías</p></span><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
     </div>
   </div>
 </section>
-
-<section class="section section--grey">
-  <div class="container split">
-    <div class="rail"><div class="rail-inner"><span class="num">02</span><span class="name">La herramienta</span></div></div>
-    <div>
-      <h2 class="display sec-title">Cada parte de la operativa, en su sitio.</h2>
-      <p class="lead sec-intro">Son los mismos accesos que verá tu equipo al entrar en la app. El núcleo viene incluido y los módulos se activan cuando los necesites.</p>
-      <div class="modules">
-        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></span><h3>Inventario</h3><p>Material por departamento y familia, con stock, referencia y número de serie automáticos. Se encuentra escribiendo.</p><span class="tag inc">Incluido</span></div>
-        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Eventos</h3><p>Fechas, lugar, vehículo y equipo asignado. La app avisa si un equipo ya está comprometido en esas fechas.</p><span class="tag inc">Incluido</span></div>
-        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span><h3>Hojas de carga</h3><p>Doble control: preparado en la nave y cargado en la furgoneta. Lista para imprimir en A4.</p><span class="tag inc">Incluido</span></div>
-        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/></svg></span><h3>Hojas de ruta</h3><p>Horarios, ubicación, contactos y responsables del servicio, ordenados por hora y en PDF.</p><span class="tag inc">Incluido</span></div>
-        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg></span><h3>Incidencias</h3><p>Averías y faltas ligadas al evento y al equipo. Historial descargable por artículo.</p><span class="tag inc">Incluido</span></div>
-        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M16 5a3 3 0 0 1 0 6"/><path d="M21 20c0-2.5-1.6-4-4-4.5"/></svg></span><h3>Staff</h3><p>Técnicos y freelance, disponibilidad, horas, dietas, kilometraje y control horario.</p><span class="tag">Módulo · 39 €/mes</span></div>
-        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.7"/><circle cx="17" cy="18" r="1.7"/></svg></span><h3>Flota</h3><p>Vehículos, ITV, revisiones y asignación a cada evento.</p><span class="tag">Módulo · 19 €/mes</span></div>
-      </div>
-      <p class="mt-24"><a class="link" href="/producto">Ver el producto en detalle</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="section section--dark">
-  <div class="container split">
-    <div class="rail"><div class="rail-inner"><span class="num">03</span><span class="name">El recorrido</span></div></div>
-    <div>
-      <h2 class="display sec-title">Así sale y vuelve el material.</h2>
-      <p class="lead sec-intro">Cinco momentos que ya haces cada semana. SELBA Cargo deja constancia de cada uno.</p>
-      <ol class="route">
-        <li><span class="dot">1</span><div><h3>Inventario</h3><p>El material está dado de alta y al día.</p></div></li>
-        <li><span class="dot">2</span><div><h3>Evento</h3><p>Asignas equipos. Si hay solape de fechas, lo sabes al momento.</p></div></li>
-        <li><span class="dot">3</span><div><h3>Preparación</h3><p>En la nave se marca lo preparado.</p></div></li>
-        <li><span class="dot">4</span><div><h3>Carga</h3><p>En la furgoneta se confirma lo cargado.</p></div></li>
-        <li><span class="dot">5</span><div><h3>Descarga</h3><p>Vuelve el material y se registran las incidencias.</p></div></li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container split">
-    <div class="rail"><div class="rail-inner"><span class="num">04</span><span class="name">Para quién</span></div></div>
-    <div>
-      <h2 class="display sec-title">Para quien mueve sonido, luz y estructura.</h2>
-      <p class="lead sec-intro">Empresas técnicas de 2 a 50 personas. Si tu material entra y sale de una nave cada semana, SELBA Cargo está pensado para ti.</p>
-      <div class="depts">
-        <a href="/software-empresas-de-sonido"><b>Sonido</b><span>Sistemas, control, microfonía</span></a>
-        <a href="/software-empresas-de-iluminacion"><b>Iluminación</b><span>Robótica, convencional, control</span></a>
-        <div><b>Vídeo</b><span>Pantallas, proyección, señal</span></div>
-        <div><b>Rigging</b><span>Truss, motores, elevación</span></div>
-        <div><b>Escenario</b><span>Tarimas, praticables, cámara negra</span></div>
-        <div><b>Backline</b><span>Instrumentos y amplificación</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="cta">
-  <div class="container cta-grid">
-    <div>
-      <h2 class="display">¿Lo vemos con tu material?</h2>
-      <p>Te enseñamos SELBA Cargo con tu propio inventario y un evento real. Si encaja, te damos acceso para probarlo con tu equipo.</p>
-      <div class="cta-actions">
-        <a class="btn btn--primary btn--lg" href="/contacto">Solicitar demo</a>
-        <a class="btn btn--ghost-dark btn--lg" href="/precios">Ver precios</a>
-      </div>
-    </div>
-    <div class="cta-contact">
-      <a href="tel:+34667938630">667 93 86 30<span>Llámanos</span></a>
-      <a href="mailto:selbaidea@gmail.com">selbaidea@gmail.com<span>Escríbenos</span></a>
-    </div>
-  </div>
-</section>
-
 
 </main>
 

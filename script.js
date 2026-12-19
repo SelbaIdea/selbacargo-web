@@ -14,6 +14,21 @@
     });
   }
 
+  // Menú: desplegable Soluciones (clic en móvil y con teclado; en escritorio también se abre al pasar el ratón)
+  document.querySelectorAll('.nav-drop').forEach(function (d) {
+    var b = d.querySelector('.nav-drop__btn');
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = d.classList.toggle('is-open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.nav-drop.is-open').forEach(function (d) {
+      if (!d.contains(e.target)) { d.classList.remove('is-open'); d.querySelector('.nav-drop__btn').setAttribute('aria-expanded', 'false'); }
+    });
+  });
+
   // Año en el pie
   var y = document.querySelector('[data-year]');
   if (y) y.textContent = new Date().getFullYear();
