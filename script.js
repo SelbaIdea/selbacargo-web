@@ -51,15 +51,18 @@
     }
 
     var bad = [];
-    if (!val('nombre')) bad.push('nombre');
+    // Todos los campos son obligatorios
+    ['nombre', 'empresa'].forEach(function (n) { if (!val(n)) bad.push(n); });
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email'))) bad.push('email');
+    if (val('telefono').replace(/[^0-9]/g, '').length < 9) bad.push('telefono');
+    ['asunto', 'equipo', 'mensaje'].forEach(function (n) { if (!val(n)) bad.push(n); });
     var priv = form.elements['privacidad'];
     var privOk = !priv || priv.checked;
-    form.querySelectorAll('.field input').forEach(function (i) { i.style.borderColor = ''; });
+    form.querySelectorAll('.field input, .field select, .field textarea').forEach(function (i) { i.style.borderColor = ''; });
     if (bad.length) {
       bad.forEach(function (n) { form.elements[n].style.borderColor = 'var(--danger)'; });
       form.elements[bad[0]].focus();
-      show(err, 'Revisa los campos marcados: necesitamos tu nombre y un correo válido.');
+      show(err, 'Revisa los campos marcados: todos son obligatorios, con un correo y un teléfono válidos.');
       return;
     }
     if (!privOk) {
@@ -82,6 +85,7 @@
         'Teléfono: ' + (val('telefono') || '-'),
         'Personas en el equipo: ' + (val('equipo') || '-'),
         'Política de privacidad: aceptada',
+        'Acepta recibir publicidad por email: ' + (form.elements['publicidad'] && form.elements['publicidad'].checked ? 'Sí' : 'No'),
         '',
         val('mensaje')
       ].join('\n');

@@ -73,24 +73,25 @@
       <form class="form" id="contactForm" data-formspree="" data-email="selbaidea@gmail.com" novalidate>
         <div class="row2">
           <div class="field"><label for="nombre">Nombre <span class="req">*</span></label><input id="nombre" name="nombre" type="text" autocomplete="name" maxlength="80" required></div>
-          <div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" type="text" autocomplete="organization" maxlength="120"></div>
+          <div class="field"><label for="empresa">Empresa <span class="req">*</span></label><input id="empresa" name="empresa" type="text" autocomplete="organization" maxlength="120" required></div>
         </div>
         <div class="row2">
           <div class="field"><label for="email">Correo electrónico <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" required></div>
-          <div class="field"><label for="tel">Teléfono</label><input id="tel" name="telefono" type="tel" autocomplete="tel" maxlength="30"></div>
+          <div class="field"><label for="tel">Teléfono <span class="req">*</span></label><input id="tel" name="telefono" type="tel" autocomplete="tel" maxlength="30" required></div>
         </div>
         <div class="row2">
-          <div class="field"><label for="asunto">Motivo</label>
-            <select id="asunto" name="asunto">
+          <div class="field"><label for="asunto">Motivo <span class="req">*</span></label>
+            <select id="asunto" name="asunto" required>
+              <option value="" disabled selected>Elige un motivo</option>
               <option>Solicitar una demo</option>
               <option>Pedir presupuesto</option>
               <option>Promoción fundadores</option>
               <option>Otra consulta</option>
             </select>
           </div>
-          <div class="field"><label for="equipo">Personas en el equipo</label>
-            <select id="equipo" name="equipo">
-              <option value="">Sin indicar</option>
+          <div class="field"><label for="equipo">Personas en el equipo <span class="req">*</span></label>
+            <select id="equipo" name="equipo" required>
+              <option value="" disabled selected>Elige una opción</option>
               <option>1 a 4</option>
               <option>5 a 10</option>
               <option>11 a 25</option>
@@ -98,13 +99,14 @@
             </select>
           </div>
         </div>
-        <div class="field"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="5" maxlength="3000" placeholder="Qué material movéis, cuántos eventos al mes, qué os gustaría resolver…"></textarea></div>
+        <div class="field"><label for="mensaje">Mensaje <span class="req">*</span></label><textarea id="mensaje" name="mensaje" rows="5" maxlength="3000" required placeholder="Qué material movéis, cuántos eventos al mes, qué os gustaría resolver…"></textarea></div>
         <input type="text" name="_gotcha" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="alert alert--ok" id="formOk" role="status"></div>
         <div class="alert alert--err" id="formErr" role="alert"></div>
         <div class="consent">
-          <p class="caption"><strong>Información básica sobre protección de datos.</strong> Responsable: Christian Figueruelo Hernández (SELBA I.D.E.A.). Finalidad: atender tu solicitud. Base legal: tu consentimiento. Destinatarios: no se ceden datos salvo obligación legal. Derechos: acceso, rectificación, supresión y otros, en <a href="mailto:selbaidea@gmail.com">selbaidea@gmail.com</a>. Más información en la <a href="/politica-de-privacidad">Política de privacidad</a> y en <a href="/proteccion-de-datos">Protección de datos</a>.</p>
+          <p class="caption"><strong>Información básica sobre protección de datos.</strong> Responsable: Christian Figueruelo Hernández (SELBA I.D.E.A.). Finalidad: atender tu solicitud y, solo si lo marcas, enviarte comunicaciones comerciales. Base legal: tu consentimiento. Destinatarios: no se ceden datos salvo obligación legal. Derechos: acceso, rectificación, supresión y otros, en <a href="mailto:selbaidea@gmail.com">selbaidea@gmail.com</a>. Más información en la <a href="/politica-de-privacidad">Política de privacidad</a> y en <a href="/proteccion-de-datos">Protección de datos</a>.</p>
           <label class="check"><input type="checkbox" id="privacidad" name="privacidad" value="Aceptada" required> <span>He leído y acepto la <a href="/politica-de-privacidad">Política de privacidad</a>. <span class="req">*</span></span></label>
+          <label class="check"><input type="checkbox" id="publicidad" name="publicidad" value="Sí"> <span>Quiero recibir por email novedades y ofertas de SELBA Cargo y SELBA I.D.E.A. Puedo darme de baja cuando quiera.</span></label>
         </div>
         <div class="form-foot">
           <button class="btn btn--primary btn--lg" type="submit">Enviar mensaje</button>

@@ -487,3 +487,5 @@ strong{color:var(--text);font-weight:600}
 /* Inicio: frase clave como H1 y lema con el aspecto del titular */
 h1.hero-kicker{font-family:var(--f);font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-3);line-height:1.5;display:block;margin-bottom:24px}
 .hero-title{font-family:var(--fd);font-weight:600;text-transform:uppercase;letter-spacing:.005em;line-height:1.02;font-size:clamp(2.5rem,5.6vw,4.4rem);color:var(--text)}
+.field select:invalid{color:var(--text-3)}
+.field select option{color:var(--text)}
