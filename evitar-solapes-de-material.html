@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="/selba-cookies-config.js" defer></script>
+<script src="/selba-cookies.js" defer></script>
+<title>Cómo evitar que el mismo material esté en dos eventos · SELBA Cargo</title>
+<meta name="description" content="Evita la doble reserva de material, técnicos y vehículos en empresas de eventos. SELBA Cargo avisa al asignar un equipo que ya está comprometido en esas fechas.">
+<link rel="canonical" href="https://selbacargo.com/evitar-solapes-de-material">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SELBA Cargo">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://selbacargo.com/evitar-solapes-de-material">
+<meta property="og:title" content="Cómo evitar que el mismo material esté en dos eventos · SELBA Cargo">
+<meta property="og:description" content="Evita la doble reserva de material, técnicos y vehículos en empresas de eventos. SELBA Cargo avisa al asignar un equipo que ya está comprometido en esas fechas.">
+<meta property="og:image" content="https://selbacargo.com/img/og-selbacargo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SELBA Cargo, software de gestión para empresas técnicas de eventos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1E1F24">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/oswald-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/selba/selba-sello.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://selbacargo.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Evitar solapes de material",
+     "item": "https://selbacargo.com/evitar-solapes-de-material"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué es un solape de material?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es cuando el mismo equipo está asignado a dos eventos cuyas fechas coinciden. Normalmente se descubre al preparar la carga, cuando el material ya no está."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿SELBA Cargo impide asignar un equipo ocupado?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Al asignar material, la app avisa si ese equipo ya está comprometido en otro evento que coincide en fechas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿También controla técnicos y vehículos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, con los módulos Staff y Flota: no deja asignar el mismo trabajador o el mismo vehículo a dos eventos que coinciden en fechas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué fechas cuentan para el solape?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Las fechas del evento que registras en SELBA Cargo. Por eso conviene incluir los días de montaje y desmontaje."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="/" aria-label="SELBA Cargo, inicio"><img src="/img/logo-selba-cargo.png" alt="SELBA Cargo" width="114" height="34"></a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/producto">Producto</a>
+      <a href="/precios">Precios</a>
+      <a href="/contacto">Contacto</a>
+      <div class="nav-mobile-cta"><a class="btn btn--primary" href="/contacto">Solicitar demo</a></div>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+34667938630"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>667 93 86 30</a>
+      <a class="btn btn--primary" href="/contacto">Solicitar demo</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="/">Inicio</a><span>/</span>Evitar solapes de material</div>
+    <h1 class="display">El mismo equipo no puede estar en dos eventos<span class="hl">.</span></h1>
+    <p class="lead">La doble reserva es uno de los errores más caros de una empresa técnica: se descubre tarde, obliga a subalquilar con prisa y deja mal al cliente. SELBA Cargo avisa en el momento en que asignas algo que ya está ocupado.</p>
+    <div class="hero-actions mt-40">
+      <a class="btn btn--primary btn--lg" href="/contacto">Solicitar demo</a>
+      <a class="btn btn--lg" href="/producto">Ver todo el producto</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="border-top:0">
+  <div class="container split">
+    <div class="rail"><div class="rail-inner"><span class="num">01</span><span class="name">Por qué pasa</span></div></div>
+    <div>
+      <h2 class="display sec-title">Los solapes no son descuidos. Son falta de información.</h2>
+      <p class="lead sec-intro">Cuando el calendario está en un sitio, el inventario en otro y las reservas en la cabeza de cada comercial, nadie tiene la foto completa. El conflicto aparece cuando se prepara la carga, y entonces ya no hay margen.</p>
+      <ul class="problems">
+        <li><span class="k">A</span><h3>Dos personas reservan</h3><p>Cada una cree que el material está libre, porque mira una lista que no es la misma.</p></li>
+        <li><span class="k">B</span><h3>Eventos que se alargan</h3><p>Un montaje del viernes y un desmontaje del domingo ocupan más días de los que dice el cartel.</p></li>
+        <li><span class="k">C</span><h3>No solo es el material</h3><p>El mismo técnico o la misma furgoneta también se pueden asignar a dos sitios a la vez.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section--grey">
+  <div class="container feature">
+    <div>
+      <span class="overline">Cómo funciona</span>
+      <h2 class="display mt-16">El aviso llega al asignar, no al cargar.</h2>
+      <p class="lead">Cada evento tiene sus fechas. Al asignar material, SELBA Cargo comprueba si ese equipo ya está comprometido en otro evento que coincide y te lo dice en la misma pantalla.</p>
+      <ul class="checks">
+        <li>Aviso de solape al asignar material a un evento</li>
+        <li>Disponibilidad por fechas en el inventario</li>
+        <li>Con el módulo Staff, no se puede asignar un técnico a dos eventos que coinciden</li>
+        <li>Con el módulo Flota, lo mismo con los vehículos</li>
+        <li>Calendario y pizarra de la nave con todos los eventos a la vista</li>
+      </ul>
+    </div>
+    <div class="feature-ui" aria-hidden="true">
+      <div class="appwin appwin--card" style="grid-template-columns:1fr">
+        <div class="aw-main"><div class="aw-body" style="background:var(--surface)">
+          <div class="aw-head"><div><span class="aw-title">Asignar material</span><div class="aw-sub">Feria de muestras · 20–22 jun</div></div></div>
+          <div class="aw-panel"><table class="aw-table">
+            <thead><tr><th>Cant.</th><th>Ref.</th><th>Artículo</th><th>Estado</th></tr></thead>
+            <tbody>
+              <tr><td class="q">6×</td><td><span class="ref">BE12</span></td><td class="nm">Beam 230</td><td><span class="badge badge--ok">Disponible</span></td></tr>
+              <tr><td class="q">8×</td><td><span class="ref">WS08</span></td><td class="nm">Wash LED 19×15</td><td><span class="badge badge--err">Solape</span></td></tr>
+              <tr><td class="q">1×</td><td><span class="ref">MX02</span></td><td class="nm">Mesa de iluminación</td><td><span class="badge badge--ok">Disponible</span></td></tr>
+            </tbody></table>
+            <div class="aw-foot"><span>WS08 · 6 unidades en «Gala Baile» (21 jun)</span><span class="aw-btn">Ver evento</span></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="rail"><div class="rail-inner"><span class="num">02</span><span class="name">Buenas prácticas</span></div></div>
+    <div>
+      <h2 class="display sec-title">Cuatro hábitos que reducen los solapes.</h2>
+      <p class="lead sec-intro">Valen con cualquier herramienta. Con SELBA Cargo, la mayoría se cumplen solos.</p>
+      <ul class="checks">
+        <li><strong>Un solo calendario de eventos</strong> para toda la empresa, no uno por comercial</li>
+        <li><strong>Fechas reales de ocupación</strong>: desde la salida de nave hasta la descarga, no solo el día del evento</li>
+        <li><strong>Asignar el material al confirmar el evento</strong>, no la víspera</li>
+        <li><strong>Registrar lo que vuelve averiado</strong>: un equipo en reparación tampoco está disponible</li>
+      </ul>
+      <div class="modules mt-40">
+        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Eventos</h3><p>Fechas, lugar, vehículo, equipo y aviso de solapes.</p><span class="tag inc">Incluido</span></div>
+        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M16 5a3 3 0 0 1 0 6"/><path d="M21 20c0-2.5-1.6-4-4-4.5"/></svg></span><h3>Staff</h3><p>Técnicos y freelance sin dobles asignaciones.</p><span class="tag">Módulo · 39 €/mes</span></div>
+        <div class="mod"><span class="circle"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/><path d="M8 21h8"/></svg></span><h3>Pizarra</h3><p>Calendario y tareas en la tele de la nave.</p><span class="tag inc">Incluido</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="rail"><div class="rail-inner"><span class="num">+</span><span class="name">Dudas</span></div></div>
+    <div>
+      <h2 class="display sec-title">Preguntas frecuentes.</h2>
+      <div class="faq mt-24">
+        <details><summary>¿Qué es un solape de material?</summary><p>Es cuando el mismo equipo está asignado a dos eventos cuyas fechas coinciden. Normalmente se descubre al preparar la carga, cuando el material ya no está.</p></details>
+        <details><summary>¿SELBA Cargo impide asignar un equipo ocupado?</summary><p>Al asignar material, la app avisa si ese equipo ya está comprometido en otro evento que coincide en fechas.</p></details>
+        <details><summary>¿También controla técnicos y vehículos?</summary><p>Sí, con los módulos Staff y Flota: no deja asignar el mismo trabajador o el mismo vehículo a dos eventos que coinciden en fechas.</p></details>
+        <details><summary>¿Qué fechas cuentan para el solape?</summary><p>Las fechas del evento que registras en SELBA Cargo. Por eso conviene incluir los días de montaje y desmontaje.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <span class="overline">Sigue leyendo</span>
+    <div class="rel-grid mt-16">
+        <a class="rel-card" href="/hojas-de-carga-para-eventos"><span>Hojas de carga</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="rel-card" href="/inventario-material-tecnico-eventos"><span>Inventario de material técnico</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="rel-card" href="/software-empresas-de-sonido"><span>Empresas de sonido</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="rel-card" href="/software-empresas-de-iluminacion"><span>Empresas de iluminación</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container cta-grid">
+    <div>
+      <h2 class="display">Deja de descubrir los solapes en la nave.</h2>
+      <p>Te enseñamos cómo funciona con tu calendario real. Después lo pruebas 14 días con tu equipo.</p>
+      <div class="cta-actions">
+        <a class="btn btn--primary btn--lg" href="/contacto">Solicitar demo</a>
+        <a class="btn btn--ghost-dark btn--lg" href="/precios">Ver precios</a>
+      </div>
+    </div>
+    <div class="cta-contact">
+      <a href="tel:+34667938630">667 93 86 30<span>Llámanos</span></a>
+      <a href="mailto:selbaidea@gmail.com">selbaidea@gmail.com<span>Escríbenos</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <img src="/img/logo-selba-cargo-light.png" alt="SELBA Cargo" width="107" height="32">
+        <p>Coordinación de Almacenes, Recursos y Gestión Operativa. Software para empresas técnicas de eventos.</p>
+      </div>
+      <div>
+        <h4>Producto</h4>
+        <a href="/producto">Cómo funciona</a>
+        <a href="/precios">Precios</a>
+        <a href="/precios#modulos">Módulos</a>
+      </div>
+      <div>
+        <h4>Soluciones</h4>
+        <a href="/hojas-de-carga-para-eventos">Hojas de carga</a>
+        <a href="/inventario-material-tecnico-eventos">Inventario</a>
+        <a href="/evitar-solapes-de-material">Evitar solapes</a>
+        <a href="/software-empresas-de-sonido">Empresas de sonido</a>
+        <a href="/software-empresas-de-iluminacion">Empresas de iluminación</a>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <a href="/contacto">Solicitar demo</a>
+        <a href="/contacto">Contacto</a>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <a href="tel:+34667938630">667 93 86 30</a>
+        <a href="mailto:selbaidea@gmail.com">selbaidea@gmail.com</a>
+        <a href="/contacto">Huesca, España</a>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>Un producto de <b>SELBA IDEA</b></span>
+      <nav class="foot-law" aria-label="Información legal">
+        <a href="/aviso-legal">Aviso legal</a>
+        <a href="/politica-de-privacidad">Política de privacidad</a>
+        <a href="/proteccion-de-datos">Protección de datos</a>
+        <a href="/politica-de-cookies">Política de cookies</a>
+        <a href="/configuracion-de-cookies" data-selba-cookies-open>Configuración de cookies</a>
+      </nav>
+      <span>© <span data-year>2026</span> SELBA IDEA · Huesca, España</span>
+    </div>
+    <div class="foot-sello">
+      <!-- Sello estándar SELBA I.D.E.A. (ver /assets/selba/selba-sello.css) -->
+      <a class="selba-sello" href="https://www.selbaidea.com/" target="_blank" rel="noopener" aria-label="Diseñado por SELBA I.D.E.A. (abre en una pestaña nueva)">
+        <img class="selba-sello__simbolo" src="/assets/selba/selba-icono.png" alt="" width="16" height="16">
+        <span class="selba-sello__texto">Diseñado por <strong>SELBA I.D.E.A.</strong></span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>
